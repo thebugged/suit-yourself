@@ -1,0 +1,6 @@
+# the site lives in web/ and needs no build step. Using web/ as the base also
+# stops Netlify from pip-installing requirements.txt (the notebook's libraries)
+[build]
+  base = "web"
+  publish = "."
+  command = ""

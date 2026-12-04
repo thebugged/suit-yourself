@@ -1,0 +1,646 @@
+{
+ "tee_f": {
+  "n": 1095,
+  "faces": 6204,
+  "delete": 1472,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2048
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8461
+   ]
+  ],
+  "asset": "joepal_crude_t-shirt_female",
+  "author": "Joel Palmius",
+  "license": "CC0"
+ },
+ "tee_m": {
+  "n": 1095,
+  "faces": 6204,
+  "delete": 892,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.434
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.4098
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    2.0001
+   ]
+  ],
+  "asset": "elvs_crude_t-shirt_male",
+  "author": "Makehuman edited by Elvaerwyn",
+  "license": "CC0"
+ },
+ "tank": {
+  "n": 726,
+  "faces": 4056,
+  "delete": 881,
+  "scale": [
+   [
+    3924,
+    10589,
+    0.0,
+    2.7814
+   ],
+   [
+    1524,
+    4370,
+    0.0,
+    5.7793
+   ],
+   [
+    1892,
+    3946,
+    0.0,
+    1.7223
+   ]
+  ],
+  "asset": "toigo_keyhole_tank_top",
+  "author": "MRT",
+  "license": "CC0"
+ },
+ "longtop": {
+  "n": 1602,
+  "faces": 9336,
+  "delete": 0,
+  "scale": [
+   [
+    3924,
+    10589,
+    0.0,
+    2.7675
+   ],
+   [
+    1524,
+    4370,
+    0.0,
+    5.7206
+   ],
+   [
+    1892,
+    3946,
+    0.0,
+    1.7066
+   ]
+  ],
+  "asset": "janexx_old_female_sweater",
+  "author": "unknown",
+  "license": "CC0"
+ },
+ "polo": {
+  "n": 2189,
+  "faces": 12252,
+  "delete": 0,
+  "scale": [
+   [
+    3924,
+    10589,
+    0.0,
+    3.1474
+   ],
+   [
+    1524,
+    4370,
+    0.0,
+    5.7236
+   ],
+   [
+    1892,
+    3946,
+    0.0,
+    1.9557
+   ]
+  ],
+  "asset": "namuhekam_male_polo_shirt",
+  "author": "Namuhekam",
+  "license": "CC0"
+ },
+ "blouse": {
+  "n": 2562,
+  "faces": 14862,
+  "delete": 0,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2028
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8441
+   ]
+  ],
+  "asset": "punkduck_lace_up_blouse",
+  "author": "punkduck",
+  "license": "CC BY 4.0"
+ },
+ "shirt": {
+  "n": 4685,
+  "faces": 13224,
+  "delete": 2168,
+  "scale": [
+   [
+    10589,
+    3924,
+    1.5797,
+    -1.5797
+   ],
+   [
+    1524,
+    4370,
+    6.1141,
+    0.3438
+   ],
+   [
+    1892,
+    3946,
+    1.316,
+    -0.6583
+   ]
+  ],
+  "asset": "elvs_male_shirt_untucked_bd1",
+  "author": "Elvaerwyn",
+  "license": "CC_by"
+ },
+ "sweater": {
+  "n": 1355,
+  "faces": 7884,
+  "delete": 2240,
+  "scale": [
+   [
+    3924,
+    10589,
+    0.0,
+    2.7574
+   ],
+   [
+    1524,
+    4370,
+    0.0,
+    5.7433
+   ],
+   [
+    1892,
+    3946,
+    0.0,
+    1.8303
+   ]
+  ],
+  "asset": "mindfront_knitted_sweater_01",
+  "author": "Mindfront (Sweden)",
+  "license": "CC BY 4.0"
+ },
+ "sweater_m": {
+  "n": 2126,
+  "faces": 12492,
+  "delete": 0,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.434
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.4098
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    2.0001
+   ]
+  ],
+  "asset": "toigo_fisherman_sweater",
+  "author": "MRT",
+  "license": "CC0"
+ },
+ "cardigan": {
+  "n": 4569,
+  "faces": 26952,
+  "delete": 0,
+  "scale": [
+   [
+    3924,
+    10589,
+    0.0,
+    2.7814
+   ],
+   [
+    1524,
+    4370,
+    0.0,
+    5.7793
+   ],
+   [
+    1892,
+    3946,
+    0.0,
+    1.7223
+   ]
+  ],
+  "asset": "mindfront_cardigan_long_open_front",
+  "author": "Mindfront (Sweden)",
+  "license": "CC BY 4.0"
+ },
+ "trousers_f": {
+  "n": 1841,
+  "faces": 8976,
+  "delete": 1384,
+  "scale": [
+   [
+    11133,
+    11141,
+    0.0,
+    1.1273
+   ],
+   [
+    11025,
+    11460,
+    0.0,
+    6.3901
+   ],
+   [
+    11130,
+    11135,
+    0.0,
+    1.3772
+   ]
+  ],
+  "asset": "mindfront_female_trousers_1",
+  "author": "Mindfront (Sweden)",
+  "license": "CC BY 4.0"
+ },
+ "skinny": {
+  "n": 2394,
+  "faces": 10926,
+  "delete": 1352,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2028
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8441
+   ]
+  ],
+  "asset": "punkduck_female_tight_jeans",
+  "author": "punkduck",
+  "license": "CC BY 3.0"
+ },
+ "wide": {
+  "n": 6879,
+  "faces": 40812,
+  "delete": 1394,
+  "scale": [
+   [
+    3924,
+    10589,
+    0.0,
+    2.7814
+   ],
+   [
+    1524,
+    4370,
+    0.0,
+    5.7793
+   ],
+   [
+    1892,
+    3946,
+    0.0,
+    1.7223
+   ]
+  ],
+  "asset": "elvs_gored_elephant_pants",
+  "author": "Elvaerwyn",
+  "license": "CC-BY"
+ },
+ "trousers_m": {
+  "n": 1824,
+  "faces": 10620,
+  "delete": 0,
+  "scale": [
+   [
+    11133,
+    11141,
+    2.0475,
+    0.5712
+   ],
+   [
+    11025,
+    11460,
+    0.3377,
+    -7.0774
+   ],
+   [
+    11130,
+    11135,
+    -0.4073,
+    1.1539
+   ]
+  ],
+  "asset": "elvs_male_trouser",
+  "author": "Elvaerwyn",
+  "license": "CC_by"
+ },
+ "jeans_m": {
+  "n": 2614,
+  "faces": 10926,
+  "delete": 1272,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.434
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.4098
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    2.0001
+   ]
+  ],
+  "asset": "punkduck_male_classic_jeans",
+  "author": "punkduck",
+  "license": "CC-BY 4.0"
+ },
+ "shorts": {
+  "n": 285,
+  "faces": 1500,
+  "delete": 253,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2028
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8441
+   ]
+  ],
+  "asset": "cortu_jeans_shorts",
+  "author": "",
+  "license": ""
+ },
+ "mini": {
+  "n": 705,
+  "faces": 3924,
+  "delete": 0,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2028
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8441
+   ]
+  ],
+  "asset": "punkduck_black_mini_skirt",
+  "author": "punkduck",
+  "license": "CC BY 3.0"
+ },
+ "pencil": {
+  "n": 2329,
+  "faces": 13656,
+  "delete": 0,
+  "scale": [
+   [
+    3924,
+    10589,
+    0.0,
+    2.7814
+   ],
+   [
+    1524,
+    4370,
+    0.0,
+    5.7793
+   ],
+   [
+    1892,
+    3946,
+    0.0,
+    1.7223
+   ]
+  ],
+  "asset": "elvs_pencil_skirt",
+  "author": "Elvaerwyn",
+  "license": "CC-BY"
+ },
+ "midi": {
+  "n": 5016,
+  "faces": 29511,
+  "delete": 0,
+  "scale": [
+   [
+    3924,
+    10589,
+    0.0,
+    2.7814
+   ],
+   [
+    1524,
+    4370,
+    0.0,
+    5.7793
+   ],
+   [
+    1892,
+    3946,
+    0.0,
+    1.7223
+   ]
+  ],
+  "asset": "elvs_gored_midi_skirt",
+  "author": "Elvaerwyn",
+  "license": "CC-BY"
+ },
+ "maxi": {
+  "n": 2992,
+  "faces": 17544,
+  "delete": 1276,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2028
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8441
+   ]
+  ],
+  "asset": "toigo_long_full_skirt",
+  "author": "MRT",
+  "license": "CC0"
+ },
+ "shift": {
+  "n": 6892,
+  "faces": 40704,
+  "delete": 1513,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2028
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8441
+   ]
+  ],
+  "asset": "toigo_shift_dress",
+  "author": "MRT",
+  "license": "CC0"
+ },
+ "flapper": {
+  "n": 6690,
+  "faces": 38538,
+  "delete": 2317,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2028
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8441
+   ]
+  ],
+  "asset": "aethelraed_flapper_dress",
+  "author": "AEthelraed_Unraed",
+  "license": "CC0"
+ },
+ "halter_midi": {
+  "n": 2655,
+  "faces": 15552,
+  "delete": 1543,
+  "scale": [
+   [
+    5399,
+    11998,
+    0.0,
+    1.398
+   ],
+   [
+    791,
+    881,
+    0.0,
+    2.2028
+   ],
+   [
+    962,
+    5320,
+    0.0,
+    1.8441
+   ]
+  ],
+  "asset": "toigo_halter_dress_midi",
+  "author": "MRT",
+  "license": "CC0"
+ }
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suit Yourself</title>
+  <meta name="description" content="A 3D fitting room: set a mannequin to your height, weight and proportions, then try on H&M clothes from a rail ranked to your taste.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Cpath d='M16 9.5a2.5 2.5 0 1 1 2.5 2.5L16 13.6 6.5 21h19L16 13.6' fill='none' stroke='%23b8862b' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+  <script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" class="logo">Suit Yourself<i aria-hidden="true"></i></a>
+    <a href="room.html">Fitting room</a>
+    <a href="about.html">How it works</a>
+    <a href="https://ariadnefeed.netlify.app" class="sister" aria-label="Ariadne, our sister project (opens another site)"><span class="lbl">Ariadne<svg class="arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span><small class="next-door" aria-hidden="true">Next door: the feed that learns your taste</small></a>
+    <a href="https://github.com/thebugged/suit-yourself" class="code">GitHub</a>
+  </nav>
+
+  <header class="home-hero">
+    <div class="home-copy">
+      <ul class="worn-strip" id="worn" aria-label="The pieces on the mannequin"></ul>
+      <div>
+      <h1 class="display"><em>Suit</em><strong>Yourself</strong></h1>
+      <p>A fitting room that starts with your body. Set the mannequin to your height and weight, shape it with four sliders, and try on H&amp;M best sellers from a rail that learns what you like.</p>
+      <div class="actions">
+        <a class="btn solid" href="room.html">Open the fitting room</a>
+        <a class="btn" href="about.html">How it works</a>
+      </div>
+      </div>
+    </div>
+    <figure class="home-stage">
+      <div class="stage" id="hero-stage" aria-hidden="true"></div>
+      <figcaption><span id="hero-caption"></span><span class="hint-drag">Drag to turn</span></figcaption>
+    </figure>
+  </header>
+
+  <section class="section">
+    <div class="section-head">
+      <h2 class="display"><em>Three</em><strong>Steps</strong></h2>
+      <p>Everything runs in your browser. Nothing you enter leaves the page.</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <img id="step1" alt="" loading="lazy" width="600" height="900">
+        <div><h3><span>1</span>Set your body</h3><p>Height and weight give a starting shape. Four sliders adjust shoulders, waist, hips and legs.</p></div>
+      </article>
+      <article class="step">
+        <img id="step2" alt="" loading="lazy" width="600" height="900">
+        <div><h3><span>2</span>Try things on</h3><p>Pick a colour and the mannequin wears it, with the sleeve length, hem and fit from the product description.</p></div>
+      </article>
+      <article class="step">
+        <img id="step3" alt="" loading="lazy" width="600" height="900">
+        <div><h3><span>3</span>The rail learns</h3><p>Every try-on pulls the rail toward pieces bought by the same kind of shopper.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="split solo">
+    <div class="copy">
+      <h2 class="display"><em>Built on</em><strong>Real bodies</strong></h2>
+      <p>The mannequin's proportions come from a US Army survey that measured thousands of people with tape and calipers. A model trained on it predicts twelve body measurements from height and weight, and the sliders move through the shapes real people have.</p>
+      <div class="stats">
+        <div><b>6,068</b><span>people measured</span></div>
+        <div><b>1.8 cm</b><span>average error</span></div>
+        <div><b>552</b><span>H&amp;M designs</span></div>
+      </div>
+      <p style="margin-top:28px"><a class="btn" href="about.html">How it works</a></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>Suit Yourself. Body data from ANSUR II (2012); clothes from H&amp;M's Kaggle dataset. A sister project to <a href="https://ariadnefeed.netlify.app">Ariadne</a>.</span>
+    <span>Built by <a href="https://maikyau.dev">Israel Maikyau</a></span>
+  </footer>
+
+  <script type="module">
+    import { createStage } from "./scene.js";
+    import { predict } from "./body.js";
+    import { data, loadData, img, cloth, $ } from "./store.js";
+    await loadData();
+    // a black item whose photo colour reads as black is a plain one, not a print
+    const lum = (hex) => { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11) / 255; };
+    const plain = (i) => i.variants[0].colour !== "Black" || lum(i.variants[0].hex) < 0.2;
+    const top = (frame, shape, pred = () => true) => data.items.filter((i) => i.frame === frame && i.shape === shape && plain(i) && pred(i)).sort((a, b) => b.sales - a.sales)[0];
+    const label = (i) => i.name.toLowerCase().includes(i.type.toLowerCase().split(/[ /]/)[0]) ? i.name : `${i.name} ${i.type.toLowerCase()}`;
+    const looks = [
+      ["Women", 168, 60, {}, [top("Women", "dress", (i) => i.length === "calf")]],
+      ["Men", 182, 78, {}, [top("Men", "knit"), top("Men", "trousers")]],
+      ["Women", 158, 74, { Hips: 1 }, [top("Women", "shirt"), top("Women", "skirt")]],
+      ["Men", 174, 92, { Shoulders: 1 }, [top("Men", "top"), top("Men", "outer"), top("Men", "trousers")]],
+    ].map(([frame, h, w, s, items]) => ({ frame, h, w, s, items: items.filter(Boolean) }));
+    const s1 = top("Women", "trousers");
+    $("step1").src = img(s1.variants[0].id);
+    $("step1").alt = s1.name;
+    $("step2").src = img(looks[0].items[0].variants[0].id);
+    $("step2").alt = looks[0].items[0].name;
+    const rail = top("Women", "knit");
+    $("step3").src = img(rail.variants[0].id);
+    $("step3").alt = rail.name;
+
+    const stage = createStage($("hero-stage"), { autoRotate: true, interactive: true, zoom: false });
+    let k = 0, held = false, idle;
+    function show() {
+      const L = looks[k % looks.length];
+      stage.render(L.frame, predict(data.model, L.frame, L.h, L.w, L.s),
+        L.items.map((item) => ({ item, variant: item.variants[0], colour: cloth(item.variants[0].hex) })));
+      $("hero-caption").textContent = `${L.frame === "Men" ? "♂" : "♀"}  ${L.h} cm, ${L.w} kg. `;
+      $("worn").style.gridTemplateColumns = `repeat(${L.items.length}, minmax(0, 170px))`;
+      $("worn").innerHTML = L.items.map((i) => `<li><img src="${img(i.variants[0].id)}" alt="" width="600" height="900"><span>${label(i)}</span></li>`).join("");
+      k++;
+    }
+    show();
+    // turning the mannequin pauses the slideshow; it carries on after a few quiet seconds
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    stage.controls.addEventListener("start", () => { held = true; stage.controls.autoRotate = false; clearTimeout(idle); });
+    stage.controls.addEventListener("end", () => {
+      clearTimeout(idle);
+      idle = setTimeout(() => { held = false; stage.controls.autoRotate = !reduced; }, 6000);
+    });
+    if (!reduced) setInterval(() => { if (!held) show(); }, 6000);
+  </script>
+</body>
+</html>
